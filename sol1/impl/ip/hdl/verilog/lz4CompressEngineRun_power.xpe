@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<POWERDATA author="Vivado Power Analysis" dataVersion="2024.2" design="bd_0_wrapper" designState="synthesized" date="Sat Oct 25 09:04:38 2025" pwrOpt="None" activityLevel="vectorless">
+	<ENVIRONMENT>
+		<DEVICE part="xc7z020" grade="commercial" package="clg484" speed="-1" process="typical" vid="No">
+		</DEVICE>
+		<VOLTAGESOURCES>
+			<SOURCE name="Vccbram" voltage="1.000000" icc="0.000945" iccq="0.002253" power="0.003197">
+			</SOURCE>
+			<SOURCE name="Vccint" voltage="1.000000" icc="0.028230" iccq="0.008465" power="0.036695">
+			</SOURCE>
+			<SOURCE name="Vccaux" voltage="1.800000" icc="0.000000" iccq="0.010316" power="0.018569">
+			</SOURCE>
+			<SOURCE name="Vccpint" voltage="1.000000" icc="0.000000" iccq="0.016483" power="0.016483">
+			</SOURCE>
+			<SOURCE name="Vccpaux" voltage="1.800000" icc="0.000000" iccq="0.010330" power="0.018594">
+			</SOURCE>
+			<SOURCE name="Vccpll" voltage="1.800000" icc="0.000000" iccq="0.003000" power="0.005400">
+			</SOURCE>
+			<SOURCE name="Vccadc" voltage="1.800000" icc="0.000000" iccq="0.020000" power="0.036000">
+			</SOURCE>
+		</VOLTAGESOURCES>
+		<THERMAL>
+			<AMBIENT value="25.000000">
+			</AMBIENT>
+			<AIRFLOW value="250.000000">
+			</AIRFLOW>
+			<HEATSINK value="none">
+			</HEATSINK>
+			<BOARDSELECTION value="medium (10&quot;x10&quot;)">
+			</BOARDSELECTION>
+			<BOARDLAYERS value="8to11 (8 to 11 Layers)">
+			</BOARDLAYERS>
+			<TSA value="0.000000">
+			</TSA>
+			<TJB value="7.400000">
+			</TJB>
+			<BOARDTEMP value="25.0 (C)">
+			</BOARDTEMP>
+			<JUNCTION value="26.6 (C)">
+			</JUNCTION>
+		</THERMAL>
+	</ENVIRONMENT>
+	<BLOCKDETAILS>
+		<BYTYPE>
+			<BLOCKTYPE name="Clocks">
+				<CLOCK name="ap_clk" freq="66.666669" belFanout="2622" sliceFanout="1134" FoPerSite="2.312169" sliceEnableRate="0.344475" leafs="0.000000" hrows="0.000000" power="0.006781">
+				</CLOCK>
+			</BLOCKTYPE>
+			<BLOCKTYPE name="LOGIC">
+				<LOGIC clock="Unclocked_or_HFN_instance" clockFreq="66.666669" clockFreq2="66.666669" toggleRate="26.111579" toggleRate2="17.380783" totalRate="79601.172075" name="ap_clk" hierName="bd_0_wrapper/bd_0_i" writeRate="0.000000" enableRate="0.000000" fanout="1.917519" ru="5.244607" fanout2="1.965426" totalFanout="5440.000000" fanoutRate="16652.382934" numNets="5496" extNets="2837" carry4s="293" luts="3015" logicCap="1428998716" signalCap="604949.103989" power="0.005554" sp="0.001894">
+				</LOGIC>
+				<LOGIC clock="ap_clk" clockFreq="66.666669" clockFreq2="66.666669" toggleRate="0.246192" toggleRate2="2.656915" totalRate="83.926404" name="ap_clk" hierName="bd_0_wrapper/bd_0_i" writeRate="0.000000" enableRate="0.151228" fanout="4.234375" ru="16.890322" fanout2="3.600000" totalFanout="542.000000" fanoutRate="109.297248" numNets="129" extNets="128" SRL="129" logicCap="19716000" signalCap="61323.163391" power="0.000007" sp="0.000013">
+				</LOGIC>
+				<LOGIC clock="ap_clk" clockFreq="66.666669" clockFreq2="66.666669" toggleRate="5.577549" toggleRate2="9.485572" totalRate="13335.920756" name="ap_clk" hierName="bd_0_wrapper/bd_0_i" writeRate="0.000000" enableRate="0.360104" fanout="3.024258" ru="11.601324" fanout2="3.665712" totalFanout="7231.000000" fanoutRate="18823.154339" numNets="2391" extNets="2391" ffs="2391" logicCap="83204999" signalCap="1035674.913696" power="0.000200" sp="0.002448">
+				</LOGIC>
+				<LOGIC clock="Unclocked_or_HFN_instance" clockFreq="66.666669" clockFreq2="17.854579" toggleRate="24.029240" toggleRate2="16.042430" totalRate="2016.828843" name="High_Fanout_Nets" hierName="bd_0_wrapper/bd_0_i" writeRate="0.000000" enableRate="0.861330" fanout="45.184000" ru="18.465785" fanout2="45.788462" totalFanout="5648.000000" fanoutRate="8574.923415" numNets="146" extNets="125" carry4s="7" ffs="49" luts="41" logicCap="20734700" signalCap="491460.274353" power="0.000069" sp="0.000765">
+				</LOGIC>
+			</BLOCKTYPE>
+			<BLOCKTYPE name="BRAM">
+				<MODULE name="ap_clk" count="48">
+					<GROUPSUMMARY>
+						<BRAM name="ap_clk" hierName="bd_0_wrapper/bd_0_i" mode="RAMB36" toggleRate="0.248382" power="0.006204" sp="0.000073" vccbram="0.000520" vccint="0.005685">
+							<RAMPORT name="A" clock="ap_clk" clockFreq="66.666669" readWidth="9" writeWidth="9" enableRate="0.056812" writeMode="READ_FIRST" writeRate="0.041830">
+							</RAMPORT>
+							<RAMPORT name="B" clock="ap_clk" clockFreq="66.666669" readWidth="9" writeWidth="9" enableRate="0.040485" writeMode="READ_FIRST" writeRate="0.055785">
+							</RAMPORT>
+						</BRAM>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="ap_clk" count="4">
+					<GROUPSUMMARY>
+						<BRAM name="ap_clk" hierName="bd_0_wrapper/bd_0_i" mode="RAMB36" toggleRate="0.175212" power="0.005139" sp="0.000000" vccbram="0.000422" vccint="0.004716">
+							<RAMPORT name="A" clock="ap_clk" clockFreq="66.666669" readWidth="2" writeWidth="2" enableRate="0.489573" writeMode="READ_FIRST" writeRate="0.489573">
+							</RAMPORT>
+							<RAMPORT name="B" clock="ap_clk" clockFreq="66.666669" readWidth="2" writeWidth="2" enableRate="0.488428" writeMode="WRITE_FIRST" writeRate="0.000000">
+							</RAMPORT>
+						</BRAM>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="ap_clk" count="1">
+					<GROUPSUMMARY>
+						<BRAM name="ap_clk" hierName="bd_0_wrapper/bd_0_i" mode="RAMB36" toggleRate="0.212080" power="0.000028" sp="0.000000" vccbram="0.000003" vccint="0.000026">
+							<RAMPORT name="A" clock="ap_clk" clockFreq="66.666669" readWidth="9" writeWidth="9" enableRate="0.000000" writeMode="READ_FIRST" writeRate="1.000000">
+							</RAMPORT>
+							<RAMPORT name="B" clock="ap_clk" clockFreq="66.666669" readWidth="9" writeWidth="9" enableRate="0.023176" writeMode="WRITE_FIRST" writeRate="0.000000">
+							</RAMPORT>
+						</BRAM>
+					</GROUPSUMMARY>
+				</MODULE>
+			</BLOCKTYPE>
+			<BLOCKTYPE name="IOBANK">
+				<IOBANK numInternalVref="0" numDelayControl="0" numLVDSBanks="0">
+				</IOBANK>
+			</BLOCKTYPE>
+		</BYTYPE>
+	</BLOCKDETAILS>
+</POWERDATA>
+

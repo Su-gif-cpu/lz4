@@ -1,0 +1,865 @@
+---
+MainSourceFile:  'D:/hlstrack/hlstrack2025-master/data_compression/L1/tests/lz4_compress/lz4_compress_test.prj/sol1/.autopilot/db/lz4_compress_test.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_676_1:  '
+    FileOffset:      676
+    FilePath:        'T:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          283700
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_676_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_690_1:  '
+    FileOffset:      690
+    FilePath:        'T:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          284166
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_690_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_704_1:  '
+    FileOffset:      704
+    FilePath:        'T:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          284633
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_704_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_1248_1:  '
+    FileOffset:      1248
+    FilePath:        'T:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_fixed_base.h'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          567991
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_1248_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_41_1:  '
+    FileOffset:      41
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\compress_utils.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1739056
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_41_1: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_T2P + BRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      66
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_68_1:  '
+    FileOffset:      68
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1742518
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_68_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_82_2:  '
+    FileOffset:      82
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1742922
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_82_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_92_3:  '
+    FileOffset:      92
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1743246
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_92_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_110_4:  '
+    FileOffset:      110
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1743920
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_110_4: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_122_5:  '
+    FileOffset:      122
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1744247
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_122_5: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_127_6:  '
+    FileOffset:      127
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1744551
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_127_6: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Resource with core_name: xpm_memory_uram pragma is ignored, because this core doesn''t exist at all '
+    FileOffset:      208
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, fifo + srl is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      215
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_222_1:  '
+    FileOffset:      222
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1747353
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_222_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_228_2:  '
+    FileOffset:      228
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1747503
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_228_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_283_3:  '
+    FileOffset:      283
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1748972
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_283_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_303_4:  '
+    FileOffset:      303
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1749714
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_303_4: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_315_5:  '
+    FileOffset:      315
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1750065
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_315_5: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_320_6:  '
+    FileOffset:      320
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1750389
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_320_6: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_120_1:  '
+    FileOffset:      120
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1762194
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_120_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_124_2:  '
+    FileOffset:      124
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1762311
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_124_2: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, ram_2p + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      149
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, ram_2p + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      150
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_157_1:  '
+    FileOffset:      157
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1763583
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_157_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_246_1:  '
+    FileOffset:      246
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1766799
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_246_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_321_1:  '
+    FileOffset:      321
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1769210
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_321_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_331_2:  '
+    FileOffset:      331
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1769492
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_331_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_340_3:  '
+    FileOffset:      340
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1769780
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_340_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_369_1:  '
+    FileOffset:      369
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1770706
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_369_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_434_1:  '
+    FileOffset:      434
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1772485
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_434_1: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, fifo + srl is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      438
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz_optional.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_115_1:  '
+    FileOffset:      115
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_downsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1782707
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_115_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_228_1:  '
+    FileOffset:      228
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_downsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1786304
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_228_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_443_1:  '
+    FileOffset:      443
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_downsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1793833
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_443_1: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      80
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_91_1:  '
+    FileOffset:      91
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1795927
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_91_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_100_2:  '
+    FileOffset:      100
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1796217
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_100_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_102_3:  '
+    FileOffset:      102
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1796264
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_102_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_126_4:  '
+    FileOffset:      126
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1797482
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_126_4: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_135_5:  '
+    FileOffset:      135
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1797854
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_135_5: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_183_1:  '
+    FileOffset:      183
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1799266
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_183_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_191_2:  '
+    FileOffset:      191
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1799503
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_191_2: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      291
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      418
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      449
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_460_1:  '
+    FileOffset:      460
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1808056
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_460_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_469_2:  '
+    FileOffset:      469
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1808379
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_469_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_471_3:  '
+    FileOffset:      471
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1808426
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_471_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_501_4:  '
+    FileOffset:      501
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1809912
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_501_4: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_510_5:  '
+    FileOffset:      510
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1810284
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_510_5: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_573_1:  '
+    FileOffset:      573
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1811925
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_573_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_578_2:  '
+    FileOffset:      578
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1812108
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_578_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_611_1:  '
+    FileOffset:      611
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1812998
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_611_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_697_1:  '
+    FileOffset:      697
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\mm2s.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1815344
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_697_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_119_1:  '
+    FileOffset:      119
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_upsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1819620
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_119_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_169_1:  '
+    FileOffset:      169
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_upsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1821369
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_169_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_285_1:  '
+    FileOffset:      285
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_upsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1824874
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_285_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_335_1:  '
+    FileOffset:      335
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_upsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1826327
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_335_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_373_1:  '
+    FileOffset:      373
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_upsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1827392
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_373_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_420_1:  '
+    FileOffset:      420
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\stream_upsizer.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1828906
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_420_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_88_1:  '
+    FileOffset:      88
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1830624
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_88_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_128_1:  '
+    FileOffset:      128
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1831723
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_128_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_175_1:  '
+    FileOffset:      175
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1832963
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_175_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_182_2:  '
+    FileOffset:      182
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1833154
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_182_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_183_3:  '
+    FileOffset:      183
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1833183
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_183_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_202_4:  '
+    FileOffset:      202
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1833864
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_202_4: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      292
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      346
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_349_1:  '
+    FileOffset:      349
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1838131
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_349_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_359_2:  '
+    FileOffset:      359
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1838350
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_359_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_361_3:  '
+    FileOffset:      361
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1838406
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_361_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_363_4:  '
+    FileOffset:      363
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1838492
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_363_4: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_385_5:  '
+    FileOffset:      385
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1839474
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_385_5: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_393_6:  '
+    FileOffset:      393
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1839920
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_393_6: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_402_7:  '
+    FileOffset:      402
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1840191
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_402_7: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      451
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_454_1:  '
+    FileOffset:      454
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1841785
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_454_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_464_2:  '
+    FileOffset:      464
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1842004
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_464_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_466_3:  '
+    FileOffset:      466
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1842060
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_466_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_468_4:  '
+    FileOffset:      468
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1842146
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_468_4: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_491_5:  '
+    FileOffset:      491
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1843187
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_491_5: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_499_6:  '
+    FileOffset:      499
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1843633
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_499_6: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_508_7:  '
+    FileOffset:      508
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1843904
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_508_7: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_570_1:  '
+    FileOffset:      570
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1845696
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_570_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_579_2:  '
+    FileOffset:      579
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1845916
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_579_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_615_1:  '
+    FileOffset:      615
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1846920
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_615_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_648_1:  '
+    FileOffset:      648
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1847882
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_648_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_716_1:  '
+    FileOffset:      716
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1849917
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_716_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_791_1:  '
+    FileOffset:      791
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\s2mm.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1851820
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_791_1: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      297
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      330
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      331
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      366
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      367
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      368
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_376_1:  '
+    FileOffset:      376
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1864005
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_376_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_419_1:  '
+    FileOffset:      419
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1865731
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_419_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_425_2:  '
+    FileOffset:      425
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1865922
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_425_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_453_3:  '
+    FileOffset:      453
+    FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\include\hw\lz4_compress.hpp'
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1867095
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_453_3: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      62
+    FilePath:        lz4_compress_test.cpp
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, FIFO + SRL is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      63
+    FilePath:        lz4_compress_test.cpp
+    Replacements:    
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_100_1:  '
+    FileOffset:      100
+    FilePath:        lz4_compress_test.cpp
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1870177
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_100_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_123_2:  '
+    FileOffset:      123
+    FilePath:        lz4_compress_test.cpp
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1870855
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_123_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_124_3:  '
+    FileOffset:      124
+    FilePath:        lz4_compress_test.cpp
+    Replacements:    
+      - FilePath:        'D:\hlstrack\hlstrack2025-master\data_compression\L1\tests\lz4_compress\lz4_compress_test.prj\sol1\.autopilot\db\lz4_compress_test.pp.0.cpp'
+        Offset:          1870885
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_124_3: '
+...
